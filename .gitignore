@@ -1,0 +1,10 @@
+notes.md
+ressources.md
+cpp.md
+CMakePresets.json
+build/
+.cache
+model/
+tests/data
+scripts/__pycache__
+build-release/
